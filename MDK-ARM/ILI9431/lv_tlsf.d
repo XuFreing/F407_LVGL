@@ -1,0 +1,13 @@
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\lv_tlsf.c
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\../lv_conf_internal.h
+ili9431\lv_tlsf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdint.h
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\../lv_conf_kconfig.h
+ili9431\lv_tlsf.o: ../lvgl/lv_conf.h
+ili9431\lv_tlsf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\limits.h
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\lv_tlsf.h
+ili9431\lv_tlsf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stddef.h
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\lv_mem.h
+ili9431\lv_tlsf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\string.h
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\lv_types.h
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\lv_log.h
+ili9431\lv_tlsf.o: ..\lvgl\src\misc\lv_assert.h

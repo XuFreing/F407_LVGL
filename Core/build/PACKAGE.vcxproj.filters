@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\cubemx_project\ILI9431\Core\build\CMakeFiles\b12e35dfe247722e99ae9a861330c386\PACKAGE_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{5927FE19-755D-3D80-ADFD-90C19C980993}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

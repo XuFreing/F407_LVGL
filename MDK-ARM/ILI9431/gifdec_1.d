@@ -1,0 +1,16 @@
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\gifdec.c
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\gifdec.h
+ili9431\gifdec_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdint.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/lv_fs.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/../lv_conf_internal.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/../lv_conf_kconfig.h
+ili9431\gifdec_1.o: ..\lvgl\lv_conf.h
+ili9431\gifdec_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdbool.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/lv_log.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/lv_types.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/lv_mem.h
+ili9431\gifdec_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stddef.h
+ili9431\gifdec_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\string.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/lv_color.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/lv_assert.h
+ili9431\gifdec_1.o: ..\lvgl\src\extra\libs\gif\../../../misc/lv_math.h

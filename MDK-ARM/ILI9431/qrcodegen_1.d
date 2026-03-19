@@ -1,0 +1,15 @@
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\qrcodegen.c
+ili9431\qrcodegen_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\limits.h
+ili9431\qrcodegen_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdlib.h
+ili9431\qrcodegen_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\string.h
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\qrcodegen.h
+ili9431\qrcodegen_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdbool.h
+ili9431\qrcodegen_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stddef.h
+ili9431\qrcodegen_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdint.h
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\../../../misc/lv_assert.h
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\../../../misc/../lv_conf_internal.h
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\../../../misc/../lv_conf_kconfig.h
+ili9431\qrcodegen_1.o: ..\lvgl\lv_conf.h
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\../../../misc/lv_log.h
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\../../../misc/lv_types.h
+ili9431\qrcodegen_1.o: ..\lvgl\src\extra\libs\qrcode\../../../misc/lv_mem.h

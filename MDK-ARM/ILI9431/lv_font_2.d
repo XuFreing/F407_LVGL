@@ -1,0 +1,16 @@
+ili9431\lv_font_2.o: ..\lvgl\src\font\lv_font.c
+ili9431\lv_font_2.o: ..\lvgl\src\font\lv_font.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../lv_conf_internal.h
+ili9431\lv_font_2.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdint.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../lv_conf_kconfig.h
+ili9431\lv_font_2.o: ..\lvgl\lv_conf.h
+ili9431\lv_font_2.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stddef.h
+ili9431\lv_font_2.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdbool.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\lv_symbol_def.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../misc/lv_area.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../misc/lv_utils.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../misc/lv_log.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../misc/lv_types.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../misc/lv_assert.h
+ili9431\lv_font_2.o: ..\lvgl\src\font\../misc/lv_mem.h
+ili9431\lv_font_2.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\string.h

@@ -1,0 +1,10 @@
+ili9431\lv_printf.o: ..\lvgl\src\misc\lv_printf.c
+ili9431\lv_printf.o: ..\lvgl\src\misc\lv_printf.h
+ili9431\lv_printf.o: ..\lvgl\src\misc\../lv_conf_internal.h
+ili9431\lv_printf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdint.h
+ili9431\lv_printf.o: ..\lvgl\src\misc\../lv_conf_kconfig.h
+ili9431\lv_printf.o: ../lvgl/lv_conf.h
+ili9431\lv_printf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdarg.h
+ili9431\lv_printf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stddef.h
+ili9431\lv_printf.o: ..\lvgl\src\misc\lv_types.h
+ili9431\lv_printf.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdbool.h

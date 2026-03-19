@@ -1,0 +1,13 @@
+ili9431\lv_async_1.o: ..\lvgl\src\misc\lv_async.c
+ili9431\lv_async_1.o: ..\lvgl\src\misc\lv_async.h
+ili9431\lv_async_1.o: ..\lvgl\src\misc\lv_types.h
+ili9431\lv_async_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdint.h
+ili9431\lv_async_1.o: ..\lvgl\src\misc\lv_mem.h
+ili9431\lv_async_1.o: ..\lvgl\src\misc\../lv_conf_internal.h
+ili9431\lv_async_1.o: ..\lvgl\src\misc\../lv_conf_kconfig.h
+ili9431\lv_async_1.o: ..\lvgl\lv_conf.h
+ili9431\lv_async_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stddef.h
+ili9431\lv_async_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\string.h
+ili9431\lv_async_1.o: ..\lvgl\src\misc\lv_timer.h
+ili9431\lv_async_1.o: ..\lvgl\src\misc\../hal/lv_hal_tick.h
+ili9431\lv_async_1.o: D:\keil5\site\ARM\ARMCC\Bin\..\include\stdbool.h

@@ -1,0 +1,9 @@
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/LVGL.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/Experimental.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/Nightly.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/Continuous.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/NightlyMemoryCheck.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/PACKAGE.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/RUN_TESTS.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/ALL_BUILD.dir
+E:/cubemx_project/ILI9431/Core/build/CMakeFiles/ZERO_CHECK.dir
